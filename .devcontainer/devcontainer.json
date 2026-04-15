@@ -1,0 +1,16 @@
+{
+  "name": "Antigravity Browser IDE",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {
+      "password": "codespacevnc"
+    }
+  },
+  "portsAttributes": {
+    "6080": {
+      "label": "Virtual Desktop",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/install.sh"
+}
